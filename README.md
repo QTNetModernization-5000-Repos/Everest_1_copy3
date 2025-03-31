@@ -14,15 +14,11 @@ build for release:
 C:\"Program Files (x86)"\"Microsoft Visual Studio"\2022\BuildTools\MSBuild\Current\Bin\MSBuild.exe Everest\Everest.csproj /p:Configuration=Release
 ```
 
-create nuget
-```
-C:\Users\Administrator\Desktop\nuget.exe pack Everest\Everest.nuspec
+run console App:
 ```
 
-push nuget
 ```
-dotnet nuget push --source "CrossRepo1" --api-key az .\AWS.Horizon.Everest.1.0.0.nupkg
-```
+
 
 Git Remotes:
 - `github`: connected to GitHub here: https://github.com/CrossRepo1/Everest
